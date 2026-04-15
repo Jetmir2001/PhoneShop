@@ -1,0 +1,92 @@
+ .featured {
+  padding: 110px 6%;
+  background: linear-gradient(180deg, #f8fafc, #eef2f7);
+}
+
+.featured-header {
+  text-align: center;
+  max-width: 620px;
+  margin: 0 auto 65px;
+}
+
+.featured-subtitle {
+  display: inline-block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #2563eb;
+  margin-bottom: 10px;
+}
+
+.featured h2 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 12px;
+}
+
+.featured-header p {
+  color: #64748b;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.phone-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+}
+
+.phone-card {
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 38px 30px;
+  text-align: center;
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.phone-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 30px 70px rgba(15, 23, 42, 0.15);
+}
+
+.phone-card img {
+  width: 190px;
+  margin-bottom: 25px;
+  transition: transform 0.3s ease;
+}
+
+.phone-card:hover img {
+  transform: scale(1.05);
+}
+
+.phone-card h3 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.phone-card .price {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #2563eb;
+  margin-bottom: 22px;
+}
+
+.phone-card button {
+  padding: 12px 28px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: #ffffff;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.phone-card button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 14px 35px rgba(37, 99, 235, 0.4);
+}

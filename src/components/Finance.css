@@ -1,0 +1,85 @@
+ .financing-section {
+  padding: 80px 5%;
+  background: #f5f5f7;
+  text-align: center;
+}
+
+.financing-section h2 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #111827;
+}
+
+.financing-subtitle {
+  font-size: 1rem;
+  color: #6b7280;
+  margin-bottom: 50px;
+}
+
+/* FLEX GRID */
+.financing-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* CARD */
+.finance-card {
+  background: #322e2e;
+  width: 180px;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.finance-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 35px rgba(0,0,0,0.12);
+}
+
+.finance-card h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.finance-card p {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-bottom: 5px;
+}
+
+.interest {
+  font-size: 0.75rem;
+  color: #2563eb;
+}
+
+/* SELECTED CARD */
+.finance-card.selected {
+  border: 2px solid #2563eb;
+  box-shadow: 0 16px 35px rgba(37,99,235,0.2);
+}
+
+/* SUMMARY */
+.financing-summary {
+  margin-top: 30px;
+  font-size: 1rem;
+  color: #111827;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .financing-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .finance-card {
+    width: 90%;
+  }
+}

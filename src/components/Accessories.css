@@ -1,0 +1,63 @@
+ .accessories {
+  padding: 80px 5%;
+  background-color: #f8fafc;
+  text-align: center;
+}
+
+.accessories h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #111827;
+}
+
+.accessories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.accessory-card {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.accessory-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.accessory-card img {
+  width: 140px;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.accessory-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+  color: #111827;
+}
+
+.accessory-card p {
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #1f2937;
+}
+
+.accessory-card button {
+  padding: 8px 20px;
+  border-radius: 10px;
+  background-color: #1d4ed8;
+  color: #ffffff;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.accessory-card button:hover {
+  background-color: #2563eb;
+}
